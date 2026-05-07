@@ -4,16 +4,13 @@ class Navbtn extends StatefulWidget {
   @override
   State<Navbtn> createState() => _NavbtnState();
 }
-
 class _NavbtnState extends State<Navbtn> {
     int _selectedNavbar = 0;
-    
     void _changeSelectedNavbar(int index) {
       setState(() {
         _selectedNavbar = index;
       });
     }
-
     @override
   Widget build(BuildContext context) {
     return Scaffold(

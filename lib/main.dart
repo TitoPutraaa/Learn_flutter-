@@ -1,4 +1,4 @@
-  import 'package:first_flutter/navbar/navbtn.dart';
+  import 'package:first_flutter/gambar.dart';
 import 'package:flutter/material.dart';
   import 'package:first_flutter/home.dart';
   import 'package:first_flutter/interface2.dart';
@@ -10,6 +10,11 @@ import 'package:flutter/material.dart';
   import 'package:first_flutter/interface4/homeGrid.dart';
   import 'package:first_flutter/interface4/gridViewCount.dart';
   import 'package:first_flutter/navbar/navbtn.dart';
+  import 'package:first_flutter/navbar/drawer.dart';
+  import 'package:first_flutter/navbar/navbtn.dart';
+  import 'package:first_flutter/navbar/navdrawer.dart';
+  import 'package:first_flutter/form/form1.dart';
+  import 'package:first_flutter/form/form2.dart';
 
 
 
@@ -27,7 +32,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Navbtn(),
+      home: Gambar(),
     );
   }
 }

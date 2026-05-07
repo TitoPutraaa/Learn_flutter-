@@ -4,19 +4,19 @@ Widget _drawerHeader() {
   return UserAccountsDrawerHeader(
     currentAccountPicture: ClipOval(
       child: Image(
-        image: AssetImage('/assets/nippon.jpg'),
+        image: AssetImage('nippon.jpg'),
         fit: BoxFit.cover,
       ),
     ),
     otherAccountsPictures: [
       ClipOval(
-        child: Image(image: AssetImage('/assets/nippon.jpg'),
+        child: Image(image: AssetImage('nippon.jpg'),
         fit: BoxFit.cover,
         ),
       ),
       ClipOval(
         child: Image(
-          image: AssetImage('/assets/nippon.jpg')),
+          image: AssetImage('nippon.jpg')),
       )
     ],
     accountName: Text('Belajar Flutter'),
